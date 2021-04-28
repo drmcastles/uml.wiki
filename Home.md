@@ -1,1 +1,1 @@
-![](https://github.com/drmcastles/uml/blob/main/em_think.png)
+![](https://github.com/drmcastles/uml/blob/main/think_uml.svg)
